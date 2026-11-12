@@ -35,5 +35,7 @@ write_to = "src/personnel/_version.py"
 dev = [
     "ipython",
     "ruff",
+    "pytest",
+    "pytest-cov",
     "ty",
 ]
