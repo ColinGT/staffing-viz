@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 
 [project]
-name = "personnel"
+name = "visualize"
 dynamic = ["version"]
 description = "Add your description here"
 readme = "README.md"
@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.scripts]
-personnel = "personnel:main"
+make-viz = "visualize.make_viz:main"
 
 [tool.ruff.lint]
 select = [

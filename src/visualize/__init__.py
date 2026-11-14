@@ -1,6 +1,6 @@
 """<docstring>"""
 try:
-    from personnel._version import __version__
+    from visualize._version import __version__
 except ImportError:
     __version__ = "0.0.0"
 
