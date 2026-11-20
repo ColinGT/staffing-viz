@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.scripts]
-make-viz = "visualize.make_viz:main"
+make-hbars = "visualize.plot_hbars:plot_hbars"
 
 [tool.ruff]
 line-length = 88
@@ -31,8 +31,12 @@ select = [
     "B",   # flake8-bugbear
 ]
 
+[tool.setuptools]
+packages.find.where = ["src"]
+package-data."visualize.data" = ["*.csv"]
+
 [tool.setuptools_scm]
-write_to = "src/personnel/_version.py"
+write_to = "src/visualize/_version.py"
 
 [dependency-groups]
 dev = [
