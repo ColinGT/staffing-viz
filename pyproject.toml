@@ -18,6 +18,9 @@ dependencies = [
 [project.scripts]
 make-viz = "visualize.make_viz:main"
 
+[tool.ruff]
+line-length = 88
+
 [tool.ruff.lint]
 select = [
     "E",   # pycodestyle errors
