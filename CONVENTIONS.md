@@ -1,0 +1,17 @@
+# Project Conventions
+- Package layout uses `src/visualize/` and tests live in `tests/`
+- Environment is managed with `uv`
+    - commands with `uv run` (e.g., `uv run pytest`, `uv run ruff check .`)
+- Type-hint all functions
+    - `def function(param: type_a | type_b) -> type_c:`
+    - use `from __future__ import annotations` where appropriate
+- Separate data loading/cleaning from plotting
+    - loading/clearning should live in `visualize.data` and leverage pandas
+    - plotting should live in `visualize.plots` and leverage matplotlib
+- Plotting functions should
+    - accept an optional `ax: matplotlib.axes.Axes | None = None`
+    - return `(fig, ax)` so they are testable without `plt.show()`
+- Use Test Driven Design
+    - write tests first, then implement code
+    - when asked/instructed to create a test, ONLY create or edit test files
+    - do not implement the production code until specifically asked/instructed
