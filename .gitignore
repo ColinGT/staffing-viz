@@ -9,3 +9,10 @@ _version.py
 
 # Virtual environments
 .venv
+.vscode
+.pytest_cache
+
+# Output file types
+*.jpg
+*.png
+*.pdf
